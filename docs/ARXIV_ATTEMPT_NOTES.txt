@@ -1,0 +1,6 @@
+- arXiv may require endorsement
+- arXiv version should be more formal
+- remove manifesto tone
+- keep definitions and lemmas clean
+- include Lean/Sage appendix
+- do not submit until PDF is polished

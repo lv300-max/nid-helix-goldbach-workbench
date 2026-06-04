@@ -1,0 +1,2 @@
+Description:
+This OSF project archives the NID / HELIX Goldbach workbench, including paper draft, Lean formal definitions, Sage audit script, and release zip.

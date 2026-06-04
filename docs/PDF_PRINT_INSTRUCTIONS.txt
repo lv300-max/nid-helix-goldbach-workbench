@@ -1,0 +1,10 @@
+PDF build note:
+
+pandoc was not available in this local environment.
+
+Generated files:
+- paper/NID_HELIX_GOLDBACH_WORKBENCH.html
+- paper/NID_HELIX_GOLDBACH_WORKBENCH.pdf
+
+Print-ready fallback:
+Open paper/NID_HELIX_GOLDBACH_WORKBENCH.html in a browser and use Print -> Save as PDF if a polished browser-rendered PDF is preferred.

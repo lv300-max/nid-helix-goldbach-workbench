@@ -1,0 +1,4 @@
+- viXra can be used as backup public posting
+- lower barrier
+- weaker reputation
+- use only if Zenodo/GitHub/OSF are not enough

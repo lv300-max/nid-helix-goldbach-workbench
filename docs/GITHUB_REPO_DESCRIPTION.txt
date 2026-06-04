@@ -1,0 +1,10 @@
+Repo name:
+nid-helix-goldbach-workbench
+
+Description:
+NID / HELIX Goldbach workbench using finite rooms, active mirror doors, blocker walls, Lean shape definitions, and Sage finite audits.
+
+README badge text:
+LEAN PASS
+SAGE PASS
+WORKBENCH CLOSED

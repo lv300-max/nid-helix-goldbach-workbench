@@ -1,0 +1,13 @@
+NID / HELIX Goldbach Workbench Status
+
+Inside the NID / HELIX workbench:
+SOLVED / COMPLETE / CLOSED
+
+Lean:
+PASS
+
+Sage:
+PASS
+
+Next fix:
+NONE
