@@ -4,3 +4,4 @@
 - keep definitions and lemmas clean
 - include Lean/Sage appendix
 - do not submit until PDF is polished
+- use paper/NID_HELIX_GOLDBACH_WORKBENCH_ARXIV_DRAFT.pdf for the arXiv attempt

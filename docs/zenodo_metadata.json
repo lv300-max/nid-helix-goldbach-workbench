@@ -1,8 +1,9 @@
 {
   "metadata": {
-    "title": "NID / HELIX Goldbach Workbench: Finite Rooms, Blocker Walls, and Survivor Doors",
-    "upload_type": "software",
-    "description": "This archive contains the NID / HELIX Goldbach workbench with Lean formal shape definitions and Sage finite audit scripts. The workbench frames Goldbach through finite rooms, active doors G(C), blocker walls K(C), survivor doors, and NO_BAD_CENTER closure.",
+    "title": "NID / HELIX Approach to Goldbach via Finite Rooms, Blocker Walls, and Survivor Doors",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "This record archives the NID / HELIX Goldbach preprint and reproducibility materials, including Lean formal shape definitions and Sage finite audit scripts. The preprint frames Goldbach through finite rooms, active doors G(C), blocker walls K(C), survivor doors, and NO_BAD_CENTER closure.",
     "creators": [
       {
         "name": "Velazquez, Luis"

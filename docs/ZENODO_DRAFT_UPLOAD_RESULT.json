@@ -1,12 +1,17 @@
 {
-  "deposition_id": "20544816",
-  "draft_url": "https://zenodo.org/deposit/20544816",
-  "api_url": "https://zenodo.org/api/deposit/depositions/20544816",
+  "deposition_id": "20546640",
+  "prior_record_id": "20544816",
+  "prior_doi": "10.5281/zenodo.20544816",
+  "draft_url": "https://zenodo.org/deposit/20546640",
+  "api_url": "https://zenodo.org/api/deposit/depositions/20546640",
+  "title": "NID / HELIX Approach to Goldbach via Finite Rooms, Blocker Walls, and Survivor Doors",
   "uploaded_files": [
-    "NID_HELIX_GOLDBACH_WORKBENCH.pdf",
-    "NIDScaleWall.lean",
-    "NID_HELIX_GOLDBACH_RELEASE.zip",
     "nid_goldbach_sage_audit.sage",
+    "NID_HELIX_GOLDBACH_RELEASE.zip",
+    "NID_HELIX_GOLDBACH_WORKBENCH.pdf",
+    "NID_HELIX_GOLDBACH_WORKBENCH_ARXIV_DRAFT.pdf",
+    "NID_HELIX_GOLDBACH_WORKBENCH_ARXIV_DRAFT.md",
+    "NIDScaleWall.lean",
     "README.md"
   ],
   "submitted_for_publish": false

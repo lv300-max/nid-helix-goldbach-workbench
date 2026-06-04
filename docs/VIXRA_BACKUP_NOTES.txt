@@ -2,3 +2,4 @@
 - lower barrier
 - weaker reputation
 - use only if Zenodo/GitHub/OSF are not enough
+- use the same preprint title and abstract as the arXiv draft

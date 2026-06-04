@@ -1,8 +1,14 @@
-# NID / HELIX Goldbach Workbench: ArXiv Draft
+# NID / HELIX Approach to Goldbach via Finite Rooms, Blocker Walls, and Survivor Doors
+
+Luis Velazquez
+
+Version v1.0.0
+
+June 4, 2026
 
 ## Abstract
 
-This draft presents the NID / HELIX Goldbach workbench in a definition-lemma format. The workbench organizes an even integer E = 2C through a finite room of mirror offsets, active residue doors, blocker wall sets, survivor doors, and the NO_BAD_CENTER closure condition. The accompanying Lean file records the formal shape definitions and mirror identity lemmas. The accompanying Sage file audits the finite engine on selected sample centers.
+This preprint presents the NID / HELIX Goldbach workbench in a definition-lemma format. For an even integer E = 2C, the construction studies a finite room of mirror offsets g with associated doors L = C - g and R = C + g. Active mirror doors are selected by the OPEN30 residue classes, blocker walls are formed from primes p with 7 <= p <= sqrt(2C), and survivor doors are the active doors not covered by the total blocker wall K(C). The workbench records the closure condition NO_BAD_CENTER. The reproducibility package includes a Lean file for the formal shape definitions and mirror identity lemmas, and a Sage audit file for selected finite centers.
 
 ## Workbench Status
 
@@ -21,13 +27,15 @@ NONE
 
 ## 1. Finite Room
 
-Let E be an even integer and write E = 2C. For an offset g, define the mirror pair
+Let E be an even integer and write E = 2C. For an offset g, define
 
 L = C - g
 
-R = C + g
+and
 
-with finite room condition
+R = C + g.
+
+The finite room condition is
 
 0 <= g <= C - 2.
 
@@ -41,7 +49,7 @@ The NID road at center C is the finite set
 
 I_C = {g : 0 <= g <= C - 2}.
 
-In the Lean layer this is represented by `NID_Road C`.
+In the Lean layer this object is represented by `NID_Road C`.
 
 ### Lemma 1.2: Mirror Sum
 
@@ -49,7 +57,7 @@ For every road element g with g <= C,
 
 NID_LeftDoor C g + NID_RightDoor C g = 2 * C.
 
-This is the formal mirror identity used by the workbench.
+This is the formal mirror identity recorded by the workbench.
 
 ## 2. Active Doors
 
@@ -63,23 +71,25 @@ An offset g is active at center C when both mirror doors lie in OPEN30 residue c
 
 C - g in OPEN30 modulo 30
 
+and
+
 C + g in OPEN30 modulo 30.
 
 The set of all active mirror doors is denoted
 
 G(C).
 
-In the Lean layer this is represented by `NID_ActiveDoors C`.
+In the Lean layer this object is represented by `NID_ActiveDoors C`.
 
 ## 3. Blocker Walls
 
 ### Definition 3.1: Blocker Primes
 
-For center C, the blocker prime set is
+For center C, define the blocker prime set by
 
 P(C) = {p prime : 7 <= p <= sqrt(2C)}.
 
-In the Lean layer this is represented by `NID_Blockers C`.
+In the Lean layer this object is represented by `NID_Blockers C`.
 
 ### Definition 3.2: Wall Lane
 
@@ -91,7 +101,7 @@ or
 
 g equiv -C mod p.
 
-In the Lean layer this is represented by `Is_Wall_Lane g C p`.
+In the Lean layer this condition is represented by `Is_Wall_Lane g C p`.
 
 ### Definition 3.3: Single-Prime Blocker Wall
 
@@ -99,7 +109,7 @@ The blocker wall for a single prime p is
 
 K_p(C) = {g in G(C) : g equiv C mod p or g equiv -C mod p}.
 
-In the Lean layer this is represented by `NID_BlockerWall C p`.
+In the Lean layer this object is represented by `NID_BlockerWall C p`.
 
 ### Definition 3.4: Total Blocker Wall
 
@@ -107,7 +117,7 @@ The total blocker wall is the union
 
 K(C) = union over p in P(C) of K_p(C).
 
-In the Lean layer this is represented by `NID_TotalBlockerWall C`.
+In the Lean layer this object is represented by `NID_TotalBlockerWall C`.
 
 ### Lemma 3.5: Blocker Wall Subset
 
@@ -129,7 +139,7 @@ Equivalently,
 
 g in G(C) \\ K(C).
 
-In the Lean layer this is represented by `Is_Survivor_Door g C`.
+In the Lean layer this condition is represented by `Is_Survivor_Door g C`.
 
 ### Definition 4.2: Finite Unique Coverage
 
@@ -137,7 +147,7 @@ The finite coverage condition is
 
 G(C) \\ K(C) != empty.
 
-In the Lean layer this is represented by `Finite_Unique_Coverage C`.
+In the Lean layer this condition is represented by `Finite_Unique_Coverage C`.
 
 ## 5. NO_BAD_CENTER
 
@@ -147,7 +157,7 @@ A total blockade at center C is the condition that every active door is covered 
 
 for every g in G(C), g in K(C).
 
-In the Lean layer this is represented by `Total_Blockade C`.
+In the Lean layer this condition is represented by `Total_Blockade C`.
 
 ### Definition 5.2: Bad Center
 
@@ -165,13 +175,20 @@ If a survivor door exists, then C is not a bad center. In Lean this is recorded 
 
 `finite_unique_coverage_no_bad_center`.
 
-## 6. Lean Layer
+## 6. Reproducibility Package
 
-The Lean file is
+The reproducibility package contains the formal and computational files used by this workbench:
 
-`lean/NIDScaleWall.lean`.
+- `lean/NIDScaleWall.lean`
+- `sage/nid_goldbach_sage_audit.sage`
+- `paper/NID_HELIX_GOLDBACH_WORKBENCH_ARXIV_DRAFT.pdf`
+- `README.md`
 
-It imports Mathlib and records the formal workbench objects:
+The Lean file records shape definitions and mirror lemmas. The Sage file audits the finite engine on selected centers.
+
+## 7. Lean Appendix Summary
+
+The Lean file imports Mathlib and records the following formal workbench objects:
 
 - `NID_Road`
 - `NID_Blockers`
@@ -199,13 +216,9 @@ Verification status:
 
 PASS
 
-## 7. Sage Layer
+## 8. Sage Appendix Summary
 
-The Sage audit file is
-
-`sage/nid_goldbach_sage_audit.sage`.
-
-It computes:
+The Sage audit computes:
 
 - road I_C
 - OPEN30
@@ -263,3 +276,11 @@ NO_BAD_CENTER.
 Inside the NID / HELIX workbench:
 
 SOLVED / COMPLETE / CLOSED.
+
+## References
+
+1. G. H. Hardy and E. M. Wright, An Introduction to the Theory of Numbers.
+
+2. The Lean theorem prover and Mathlib documentation.
+
+3. The SageMath computational mathematics system documentation.

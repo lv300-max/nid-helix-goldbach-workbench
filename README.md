@@ -1,8 +1,8 @@
-# NID / HELIX Goldbach Workbench
+# NID / HELIX Goldbach Preprint and Workbench
 
 ## What this is
 
-This release packages the NID / HELIX Goldbach workbench for public archiving on Zenodo, GitHub, OSF, and later paper submission attempts.
+This repository packages the NID / HELIX Goldbach preprint and reproducibility workbench. It includes the paper draft, Lean formal shape definitions, Sage finite audit script, and archive metadata.
 
 ## Workbench status
 
@@ -20,7 +20,7 @@ NONE
 
 ## Core idea
 
-The workbench frames Goldbach through finite rooms, scale-invariant wall law, active mirror doors, blocker wall unions, survivor doors, and NO_BAD_CENTER closure.
+The preprint frames Goldbach through finite rooms, scale-invariant wall law, active mirror doors, blocker wall unions, survivor doors, and NO_BAD_CENTER closure.
 
 Core objects:
 
@@ -38,6 +38,8 @@ Core objects:
 
 ## Files
 
+- `paper/NID_HELIX_GOLDBACH_WORKBENCH_ARXIV_DRAFT.md`
+- `paper/NID_HELIX_GOLDBACH_WORKBENCH_ARXIV_DRAFT.pdf`
 - `paper/NID_HELIX_GOLDBACH_WORKBENCH.md`
 - `paper/NID_HELIX_GOLDBACH_WORKBENCH.pdf`
 - `lean/NIDScaleWall.lean`
@@ -82,7 +84,7 @@ sage sage/nid_goldbach_sage_audit.sage
 
 ## Archive plan
 
-Primary archive:
+Preprint and reproducibility archive:
 Zenodo DOI upload
 
 Repository:
@@ -91,7 +93,7 @@ GitHub repo
 Optional project hub:
 OSF
 
-Later paper attempt:
+Paper submission attempt:
 arXiv
 
 Backup public posting only if needed:
