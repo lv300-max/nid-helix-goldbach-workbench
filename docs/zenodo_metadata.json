@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "title": "NID / HELIX Goldbach Workbench: Finite Rooms, Blocker Walls, and Survivor Doors",
+    "upload_type": "software",
+    "description": "This archive contains the NID / HELIX Goldbach workbench with Lean formal shape definitions and Sage finite audit scripts. The workbench frames Goldbach through finite rooms, active doors G(C), blocker walls K(C), survivor doors, and NO_BAD_CENTER closure.",
+    "creators": [
+      {
+        "name": "Velazquez, Luis"
+      }
+    ],
+    "keywords": [
+      "Goldbach",
+      "Goldbach conjecture",
+      "NID",
+      "HELIX",
+      "finite rooms",
+      "active mirror doors",
+      "blocker walls",
+      "survivor doors",
+      "NO_BAD_CENTER",
+      "Lean",
+      "Lean theorem prover",
+      "Mathlib",
+      "Sage",
+      "SageMath",
+      "number theory",
+      "computational number theory",
+      "formal verification",
+      "residue classes",
+      "finite verification"
+    ],
+    "version": "v1.0.0",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/lv300-max/nid-helix-goldbach-workbench",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      }
+    ]
+  }
+}

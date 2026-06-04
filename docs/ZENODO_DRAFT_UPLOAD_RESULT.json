@@ -1,0 +1,13 @@
+{
+  "deposition_id": "20544816",
+  "draft_url": "https://zenodo.org/deposit/20544816",
+  "api_url": "https://zenodo.org/api/deposit/depositions/20544816",
+  "uploaded_files": [
+    "NID_HELIX_GOLDBACH_WORKBENCH.pdf",
+    "NIDScaleWall.lean",
+    "NID_HELIX_GOLDBACH_RELEASE.zip",
+    "nid_goldbach_sage_audit.sage",
+    "README.md"
+  ],
+  "submitted_for_publish": false
+}
